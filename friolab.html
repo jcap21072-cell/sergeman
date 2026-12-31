@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-VE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conoce Sergeman FríoLab, plataforma de ingeniería HVACR. Prueba herramientas de conversión, Delta T y sobrecalentamiento/subenfriamiento y solicita acceso profesional.">
+  <meta name="theme-color" content="#06192e">
+  <meta property="og:title" content="FríoLab | Inversiones Sergeman">
+  <meta property="og:description" content="Herramientas HVACR para profesionales de refrigeración y climatización.">
+  <meta property="og:image" content="https://sergeman.netlify.app/og.jpg">
+  <link rel="canonical" href="https://sergeman.netlify.app/friolab.html">
+  <link rel="icon" type="image/png" href="favicon-64.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <title>FríoLab | Ingeniería HVACR — Inversiones Sergeman</title>
+  <style>
+  :root{--navy:#071c32;--navy2:#0c3558;--aqua:#65dcff;--paper:#f3f7fa;--white:#fff;--ink:#102839;--muted:#4b6476;--line:#d2e0e9;--blue:#07587e;--green:#087a44}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #1686c9;outline-offset:3px}button,input{font:inherit}.shell{max-width:1160px;margin:auto;padding:0 24px}
+  .header{background:#061727;color:white;border-bottom:1px solid #31536b}.header .shell{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand img{width:46px;height:46px;object-fit:contain;background:white;border-radius:10px;padding:4px}.brand strong{display:block;font-size:19px;letter-spacing:-.02em}.brand span{color:#8fc6e0;font-size:12px;display:block;text-transform:uppercase;font-weight:700}.nav{display:flex;align-items:center;gap:22px}.nav a{color:#d1e6f1;text-decoration:none;font-weight:600;font-size:15px}.nav a:hover{text-decoration:underline}.nav a:nth-child(2){color:var(--aqua)}
+  .hero{background:radial-gradient(ellipse at 83% 24%,#124e77 0%,transparent 47%),linear-gradient(115deg,#06182b,#0b2b49);color:#fff;padding:66px 0 58px}.hero .shell{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);gap:42px;align-items:center}.eyebrow{color:var(--aqua);font-weight:700;letter-spacing:.07em;text-transform:uppercase;font-size:14px;margin:0 0 10px}.hero h1{font-size:clamp(42px,6vw,72px);letter-spacing:-.045em;line-height:1.02;margin:0 0 18px}.hero h1 span{color:var(--aqua)}.lead{font-size:19px;color:#cbdde9;max-width:620px;margin:0 0 25px}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.button{display:inline-flex;justify-content:center;align-items:center;min-height:48px;border-radius:10px;padding:12px 19px;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;text-align:center}.primary{background:var(--aqua);color:#072139}.primary:hover{background:#b1eeff}.secondary{background:transparent;border:1px solid #7da0b9;color:white}.secondary:hover{background:#ffffff15}.darkbutton{background:#07618d;color:#fff}.darkbutton:hover{background:#08476b}.mutebutton{border:1px solid #a6c0d1;background:white;color:var(--blue)}.hero-card{border:1px solid #35627c;background:#081c30;border-radius:22px;padding:22px;box-shadow:0 18px 55px #0003}.hero-card .head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #29465d;padding-bottom:14px}.hero-card .head strong{font-size:18px}.hero-card .head span{color:#a0cee6;font-size:13px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.metric{background:#113752;border:1px solid #28516b;border-radius:14px;padding:15px 13px}.metric b{font-size:25px;color:#78e4ff;display:block;line-height:1.2}.metric span{font-size:14px;color:#c5dbe7}.hero-card .small{color:#a8bdcb;font-size:14px;margin-bottom:0}
+  .section{padding:52px 0;scroll-margin-top:12px}.section h2{font-size:clamp(26px,3.6vw,39px);line-height:1.15;letter-spacing:-.025em;margin:0 0 12px}.section .sub{color:var(--muted);max-width:760px;margin:0 0 27px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 5px 18px #0b2c4210}.card h3{font-size:21px;margin:0 0 8px;line-height:1.2}.card p{margin:0 0 16px;color:var(--muted)}.card form{display:grid;gap:13px}.field{display:grid;gap:6px}.field label{font-size:15px;font-weight:700}.field input{width:100%;min-height:45px;border-radius:9px;border:1px solid #a8bdca;background:#fafdff;padding:10px;color:var(--ink)}.field input:invalid:not(:placeholder-shown){border-color:#b84033}.result{background:#eaf6fb;border:1px solid #c3dfeb;padding:15px;border-radius:11px;min-height:74px;margin-top:4px;display:grid;gap:3px}.result span{font-size:14px;color:var(--muted)}.result output{font-size:23px;line-height:1.2;font-weight:750;color:#095d87}.result small{color:#456579;font-size:13px}.note{font-size:14px;color:var(--muted);margin-top:18px}
+  .modules{background:#e4eef4;border-block:1px solid #c9dce6}.module h3{display:flex;gap:10px;align-items:center}.module h3 span{font-size:17px;background:#d6eff9;color:#07587e;display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:42px;border-radius:9px;font-weight:750}.module ul{padding-left:20px;margin-bottom:0;color:#3c596b}.module li{margin:6px 0}
+  .plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.plan{background:white;border:1px solid var(--line);border-radius:18px;padding:25px}.plan.pro{border:2px solid #1686ad}.plan h3{font-size:27px;margin:0 0 7px}.plan strong{color:var(--blue)}.plan ul{padding-left:21px}.plan li{margin:8px 0}.plan p{color:var(--muted)}.resources{display:grid;grid-template-columns:1fr 1fr;gap:14px}.resource{display:block;text-decoration:none;padding:20px;border-radius:13px;border:1px solid var(--line);background:white}.resource:hover{border-color:#087ba1}.resource strong{display:block;font-size:18px;color:#086b94}.resource span{color:var(--muted)}.footer{background:var(--navy);color:#c9dce6;padding:30px 0}.footer .shell{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}.footer a{color:#91defd}
+  @media(max-width:830px){.hero .shell{grid-template-columns:1fr}.hero{padding:43px 0}.grid{grid-template-columns:1fr 1fr}.grid .card:last-child{grid-column:auto}.nav{gap:12px}.nav a{font-size:14px}.section{padding:36px 0}}
+  @media(max-width:600px){.shell{padding:0 16px}.header .shell{flex-wrap:wrap;min-height:auto;padding-top:13px;padding-bottom:13px;gap:14px}.nav{width:100%;justify-content:space-between;gap:8px}.nav a{font-size:14px}.grid,.plan-grid,.resources{grid-template-columns:1fr}.hero .actions .button{width:100%}.hero-card{padding:16px}.card{padding:18px}.header .brand span{font-size:11px}.metric{padding:12px}.section .sub{font-size:16px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<header class="header"><div class="shell">
+  <a class='brand' href='/'><img src="sergeman_logo_pro.png" alt="Logo Inversiones Sergeman"><div><strong>FríoLab</strong><span>Inversiones Sergeman</span></div></a>
+  <nav class="nav" aria-label="Navegación"><a href='/'>Web corporativa</a><a href="#demo">Demo</a><a href="#acceso">Acceso</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="shell">
+  <div>
+    <p class="eyebrow">Ingeniería HVACR de campo</p>
+    <h1>La tecnología<br> del frío<span>.</span></h1>
+    <p class="lead">Sergeman FríoLab reúne herramientas de refrigeración, electricidad, ingeniería y documentación técnica para profesionales.</p>
+    <div class="actions"><a class="button primary" href="#demo">Probar demostración gratuita</a><a class="button secondary" href="#acceso">Conocer acceso profesional</a></div>
+  </div>
+  <div class="hero-card"><div class="head"><strong>FríoLab 4.0 Comercial</strong><span>Sergeman</span></div>
+    <div class="metrics">
+      <div class="metric"><b>P/T</b><span>Refrigeración</span></div>
+      <div class="metric"><b>SH / SC</b><span>Análisis térmico</span></div>
+      <div class="metric"><b>ΔT</b><span>Mediciones de aire</span></div>
+      <div class="metric"><b>PRO</b><span>Gestión técnica</span></div>
+    </div><p class="small">Demostración pública independiente. La versión profesional completa mantiene acceso controlado.</p>
+  </div>
+</div></section>
+<section class="section" id="demo"><div class="shell">
+  <h2>Prueba FríoLab</h2><p class="sub">Tres herramientas de demostración con fórmulas básicas. No requieren registro ni guardan tus datos; no constituyen la aplicación profesional completa.</p>
+  <div class="grid">
+    <article class="card"><h3>Capacidad frigorífica</h3><p>Conversión de BTU/h a kW y toneladas de refrigeración (TR).</p>
+      <form id="capacity"><div class="field"><label for="btu">Capacidad (BTU/h)</label><input id="btu" name="btu" type="number" inputmode="decimal" min="0.01" max="100000000" step="any" value="12000" required></div><button class="button darkbutton" type="submit">Convertir</button>
+      <div class="result" role="status"><span>Capacidad equivalente</span><output id="cap-result">3,52 kW · 1,00 TR</output><small>1 kW ≈ 3412,142 BTU/h</small></div></form></article>
+    <article class="card"><h3>Delta T de aire</h3><p>Diferencia entre el aire de retorno y el aire de suministro.</p>
+      <form id="delta"><div class="field"><label for="return">Retorno (°C)</label><input id="return" type="number" inputmode="decimal" step="any" min="-100" max="150" value="26" required></div>
+      <div class="field"><label for="supply">Suministro (°C)</label><input id="supply" type="number" inputmode="decimal" step="any" min="-100" max="150" value="16" required></div>
+      <button class="button darkbutton" type="submit">Calcular ΔT</button><div class="result" role="status"><span>Retorno − suministro</span><output id="delta-result">10,0 °C ΔT</output><small>No determina por sí sola una falla.</small></div></form></article>
+    <article class="card"><h3>SH y SC</h3><p>Calcula a partir de temperaturas medidas y de saturación conocidas.</p>
+      <form id="shsc"><div class="field"><label for="suction">Línea de succión (°C)</label><input id="suction" type="number" inputmode="decimal" min="-100" max="150" step="any" value="12" required></div>
+      <div class="field"><label for="evap">Saturación evaporación (°C)</label><input id="evap" type="number" inputmode="decimal" min="-100" max="150" step="any" value="5" required></div>
+      <div class="field"><label for="liquid">Línea de líquido (°C)</label><input id="liquid" type="number" inputmode="decimal" min="-100" max="150" step="any" value="37" required></div>
+      <div class="field"><label for="cond">Saturación condensación (°C)</label><input id="cond" type="number" inputmode="decimal" min="-100" max="150" step="any" value="45" required></div>
+      <button class="button darkbutton" type="submit">Calcular SH / SC</button><div class="result" role="status"><span>Diferencias de temperatura</span><output id="shsc-result">SH 7,0 K · SC 8,0 K</output><small id="shsc-note">Usa saturación correcta del refrigerante y del lado correspondiente.</small></div></form></article>
+  </div>
+  <p class="note">Herramientas educativas de cálculo aritmético. Para refrigerantes con deslizamiento, usa rocío en evaporación y burbuja en condensación cuando corresponda. Confirma siempre el refrigerante, las mediciones y las especificaciones del fabricante; no son instrucciones de carga o reparación.</p>
+</div></section>
+<section class="section modules"><div class="shell"><h2>Un producto diseñado para tu oficio</h2><p class="sub">La versión profesional FríoLab utiliza módulos técnicos y de gestión en una sola interfaz.</p>
+  <div class="grid">
+    <article class="card module"><h3><span>P/T</span>Refrigeración</h3><ul><li>Presión y temperatura de saturación</li><li>SH / SC y Delta T</li><li>Carga por tubería y registro de vacío</li></ul></article>
+    <article class="card module"><h3><span>kW</span>Ingeniería</h3><ul><li>Potencia, capacitores y NTC</li><li>Carga térmica y psicrometría</li><li>Eficiencia y conversor de unidades</li></ul></article>
+    <article class="card module"><h3><span>PRO</span>Gestión técnica</h3><ul><li>Diagnóstico, códigos y manuales</li><li>Clientes, servicios y presupuestos</li><li>Historial de mediciones e informes</li></ul></article>
+  </div>
+</div></section>
+<section class="section" id="acceso"><div class="shell"><h2>Acceso a FríoLab</h2><p class="sub">La demo web ya está disponible. Solicita información sobre la versión profesional y el acceso independiente: no se cobran suscripciones ni se activan licencias desde esta página.</p>
+  <div class="plan-grid">
+    <article class="plan"><h3>Demo pública</h3><strong>Gratuita</strong><ul><li>Conversión de capacidad</li><li>Delta T de aire</li><li>Cálculo aritmético de SH y SC</li></ul><a class="button mutebutton" href="#demo">Usar herramientas</a></article>
+    <article class="plan pro"><h3>FríoLab PRO</h3><strong>Acceso controlado</strong><ul><li>Módulos especializados y refrigerantes</li><li>Gestión técnica, informes y registros</li><li>Información sobre licencia comercial</li></ul><a class="button darkbutton" href="https://wa.me/584127627440?text=Hola%20Sergeman%2C%20quiero%20informaci%C3%B3n%20sobre%20Fr%C3%ADoLab%20PRO." target="_blank" rel="noopener noreferrer">Solicitar información por WhatsApp</a></article>
+  </div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="shell"><h2>Recursos técnicos</h2><p class="sub">Complementa tu práctica con los recursos seleccionados por Inversiones Sergeman.</p>
+  <div class="resources"><a class='resource' href='/biblioteca'><strong>Biblioteca técnica</strong><span>Manuales, diagramas y códigos de error.</span></a><a class='resource' href='/aprende#curso-netfrost'><strong>Formación en refrigeración</strong><span>Curso gratuito NETFROST y otros recursos.</span></a></div>
+</div></section>
+</main>
+<footer class="footer"><div class="shell"><div><strong>Inversiones Sergeman</strong><br>Pensamos en frío · Valle de la Pascua, Guárico</div><div><a href='/'>Volver a la web</a> · <a href="tel:+584127627440">0412-7627440</a></div></div></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const num=id=>$(id).valueAsNumber;
+const fmt=(n,d)=>n.toLocaleString("es-VE",{minimumFractionDigits:d,maximumFractionDigits:d});
+const btuToKw=btu=>btu/3412.141633;
+const btuToTr=btu=>btu/12000;
+const deltaT=(a,b)=>a-b;
+const calculateSHSC=(suction,evap,liquid,cond)=>[suction-evap,cond-liquid];
+function bind(id,callback){$(id).addEventListener("submit",e=>{e.preventDefault();if(e.currentTarget.reportValidity())callback();});$(id).addEventListener("input",()=>{const o=$(id).querySelector("output");o.textContent="Pulsa calcular";});}
+bind("capacity",()=>{$("cap-result").textContent=fmt(btuToKw(num("btu")),2)+" kW · "+fmt(btuToTr(num("btu")),2)+" TR";});
+bind("delta",()=>{$("delta-result").textContent=fmt(deltaT(num("return"),num("supply")),1)+" °C ΔT";});
+bind("shsc",()=>{const [sh,sc]=calculateSHSC(num("suction"),num("evap"),num("liquid"),num("cond"));$("shsc-result").textContent="SH "+fmt(sh,1)+" K · SC "+fmt(sc,1)+" K";$("shsc-note").textContent=sh<0||sc<0?"Revisa la correspondencia de las temperaturas y las condiciones de medición.":"Usa saturación correcta del refrigerante y del lado correspondiente.";});
+</script>
+</body>
+</html>
+

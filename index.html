@@ -7,7 +7,8 @@
 <meta name="keywords" content="refrigeración Valle de la Pascua, aire acondicionado Guárico, técnico de neveras, reparación de split, HVAC, chillers, cavas de congelación, Inversiones Sergeman" />
 <meta name="robots" content="index,follow" />
 <link rel="canonical" href="https://sergeman.netlify.app/" />
-<link rel="icon" href="sergeman_logo_pro.png" />
+<link rel="icon" type="image/png" href="favicon-64.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <meta name="theme-color" content="#0A1F44" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="es_VE" />
@@ -20,7 +21,7 @@
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://sergeman.netlify.app/og.jpg" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","name":"Inversiones Sergeman","slogan":"Pensamos en frío","url":"https://sergeman.netlify.app/","logo":"https://sergeman.netlify.app/sergeman_logo_pro.png","image":"https://sergeman.netlify.app/og.jpg","telephone":"+584127627440","address":{"@type":"PostalAddress","addressLocality":"Valle de la Pascua","addressRegion":"Guárico","addressCountry":"VE"},"areaServed":"Guárico, Venezuela","sameAs":["https://www.instagram.com/inversionessergeman/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","name":"Inversiones Sergeman","slogan":"Pensamos en frío","url":"https://sergeman.netlify.app/","logo":"https://sergeman.netlify.app/sergeman_logo_pro.png","image":"https://sergeman.netlify.app/og.jpg","telephone":"+584127627440","address":{"@type":"PostalAddress","addressLocality":"Valle de la Pascua","addressRegion":"Guárico","addressCountry":"VE"},"areaServed":"Guárico, Venezuela","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"06:00","closes":"20:00"}],"sameAs":["https://www.instagram.com/inversionessergeman/"]}</script>
 <title>Inversiones Sergeman — Pensamos en frío</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -101,6 +102,27 @@
       .foot { padding-bottom: 90px; }
       @media (max-width: 760px) { .nav .seg { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); } }
       .theme-btn { min-width: 44px; min-height: 44px; }
+      .fl-feature { color:#eef8ff; background:linear-gradient(125deg,#06192e 0%,#0b2e50 65%,#06415a 100%); border:1px solid #216788; border-radius:26px; padding:clamp(24px,5vw,50px); display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr); gap:30px; align-items:center; overflow:hidden; box-shadow:0 12px 30px #051a3020; }
+      .fl-feature h2 { font-size:clamp(30px,4vw,44px); line-height:1.1; letter-spacing:-.03em; color:#fff; margin:9px 0 14px; }
+      .fl-feature h2 span { color:#54d6ff; }
+      .fl-feature p { color:#d7e9f5; font-size:16px; line-height:1.55; max-width:550px; }
+      .fl-kicker { color:#65d9ff!important; font-size:14px!important; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+      .fl-buttons { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+      .fl-buttons a { display:inline-flex; align-items:center; justify-content:center; text-decoration:none; padding:12px 17px; min-height:48px; border-radius:12px; font-weight:600; font-size:15px; }
+      .fl-primary { background:#65ddff; color:#062139; }
+      .fl-primary:hover { background:#b9f0ff; }
+      .fl-secondary { color:#fff; border:1px solid #78aec3; background:#0a2d48; }
+      .fl-secondary:hover { background:#174c68; }
+      .fl-panel { padding:19px; border:1px solid #4a8298; border-radius:19px; background:#091f36; }
+      .fl-panel-head { display:flex; align-items:center; gap:12px; font-size:16px; font-weight:700; }
+      .fl-panel-head img { width:48px;height:48px;object-fit:contain;background:#fff;border-radius:10px;padding:4px; }
+      .fl-panel-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:17px; }
+      .fl-panel-grid div { border-radius:10px; background:#113955; padding:13px 11px; min-height:74px;display:grid;gap:7px;align-content:center; }
+      .fl-panel-grid strong { color:#6cddff; font-size:18px; }
+      .fl-panel-grid span { color:#d9edf7; font-size:14px; }
+      .fl-panel p { font-size:14px; margin:14px 0 0; }
+      .fl-feature a:focus-visible { outline:3px solid #e7f8ff;outline-offset:4px; }
+      @media(max-width:760px){.fl-feature{grid-template-columns:1fr;gap:24px;border-radius:18px}.fl-buttons a{flex:1;text-align:center}.fl-panel-grid strong{font-size:16px}}
     </style>
   </head>
   <body>
@@ -125,22 +147,45 @@
         <section class="section x-promo" id="promo-web" style="padding-top:28px;padding-bottom:28px">
           <div style="background:linear-gradient(135deg,#0A1F44,#123a78);color:#fff;border:2px solid #40C8FF;border-radius:20px;padding:0 0 22px;text-align:center;max-width:900px;margin:0 auto;box-shadow:0 10px 30px rgba(10,31,68,.25);overflow:hidden">
             <div style="position:relative">
-              <img src="sergeman_hero.jpg" alt="Técnico de Inversiones Sergeman trabajando" style="width:100%;height:210px;object-fit:cover;display:block;opacity:.55"/>
+              <img src="sergeman_01_tecnico_split.jpg" alt="Técnico de Inversiones Sergeman haciendo mantenimiento a un split" style="width:100%;height:210px;object-fit:cover;display:block;opacity:.55"/>
               <div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:12px;background:linear-gradient(180deg,rgba(10,31,68,.2),rgba(10,31,68,.9))">
                 <img src="sergeman_logo_pro.png" alt="Logo Inversiones Sergeman" style="height:46px;background:#fff;border-radius:10px;padding:4px 8px;margin-bottom:8px"/>
-                <p style="margin:0 0 4px;color:#40C8FF;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem">Promoción exclusiva de la página web</p>
-                <h2 style="margin:0;color:#fff;font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.08">50% de descuento<br/>en cualquier servicio</h2>
+                <p style="margin:0 0 4px;color:#40C8FF;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem">Promo de enero · Arranca el 2027 fresquito</p>
+                <h2 style="margin:0;color:#fff;font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.08">2x1 en mantenimiento<br/>de aires split</h2>
               </div>
             </div>
             <div style="padding:16px 18px 0">
-              <p style="margin:0 0 6px;color:#dbe9ff">Solo para clientes que nos contacten desde esta página. Válido hasta el <strong>30 de noviembre de 2026</strong>.</p>
+              <p style="margin:0 0 6px;color:#dbe9ff">Le hacemos mantenimiento preventivo a <strong>2 splits y pagas solo 1</strong>. Del <strong>1 al 31 de enero de 2027</strong>.</p>
               <p id="promo-countdown" style="margin:0 0 16px;color:#40C8FF;font-weight:700"></p>
-              <h3 style="color:#fff;margin:4px 0 10px;font-size:1.1rem">Aplica en todos nuestros servicios</h3>
-              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:18px"><div style="background:rgba(255,255,255,.07);border:1px solid rgba(64,200,255,.35);border-radius:14px;overflow:hidden;text-align:left"><img src="sergeman_01_tecnico_split.jpg" alt="Aires split y ventana — Inversiones Sergeman" loading="lazy" style="width:100%;height:120px;object-fit:cover;display:block"/><div style="padding:10px 12px"><strong style="color:#fff;font-size:.95rem">Aires split y ventana</strong><p style="margin:4px 0 0;color:#cfe0f7;font-size:.82rem;line-height:1.35">Instalación, mantenimiento, carga de gas y reparación.</p></div></div><div style="background:rgba(255,255,255,.07);border:1px solid rgba(64,200,255,.35);border-radius:14px;overflow:hidden;text-align:left"><img src="trabajo_37.jpg" alt="Neveras y congeladores — Inversiones Sergeman" loading="lazy" style="width:100%;height:120px;object-fit:cover;display:block"/><div style="padding:10px 12px"><strong style="color:#fff;font-size:.95rem">Neveras y congeladores</strong><p style="margin:4px 0 0;color:#cfe0f7;font-size:.82rem;line-height:1.35">Compresor, relé, termostato, fugas y carga.</p></div></div><div style="background:rgba(255,255,255,.07);border:1px solid rgba(64,200,255,.35);border-radius:14px;overflow:hidden;text-align:left"><img src="sergeman_03_cuarto_frio.jpg" alt="Cavas y cuartos fríos — Inversiones Sergeman" loading="lazy" style="width:100%;height:120px;object-fit:cover;display:block"/><div style="padding:10px 12px"><strong style="color:#fff;font-size:.95rem">Cavas y cuartos fríos</strong><p style="margin:4px 0 0;color:#cfe0f7;font-size:.82rem;line-height:1.35">Diagnóstico, reparación y mantenimiento.</p></div></div><div style="background:rgba(255,255,255,.07);border:1px solid rgba(64,200,255,.35);border-radius:14px;overflow:hidden;text-align:left"><img src="sergeman_06_mantenimiento.jpg" alt="Mantenimiento preventivo — Inversiones Sergeman" loading="lazy" style="width:100%;height:120px;object-fit:cover;display:block"/><div style="padding:10px 12px"><strong style="color:#fff;font-size:.95rem">Mantenimiento preventivo</strong><p style="margin:4px 0 0;color:#cfe0f7;font-size:.82rem;line-height:1.35">Limpieza profunda y reporte del equipo.</p></div></div><div style="background:rgba(255,255,255,.07);border:1px solid rgba(64,200,255,.35);border-radius:14px;overflow:hidden;text-align:left"><img src="sergeman_02_manometros.jpg" alt="Fugas y gas refrigerante — Inversiones Sergeman" loading="lazy" style="width:100%;height:120px;object-fit:cover;display:block"/><div style="padding:10px 12px"><strong style="color:#fff;font-size:.95rem">Fugas y gas refrigerante</strong><p style="margin:4px 0 0;color:#cfe0f7;font-size:.82rem;line-height:1.35">Detección, soldadura de cobre y vacío.</p></div></div><div style="background:rgba(255,255,255,.07);border:1px solid rgba(64,200,255,.35);border-radius:14px;overflow:hidden;text-align:left"><img src="sergeman_05_chiller.jpg" alt="Comercial e industrial — Inversiones Sergeman" loading="lazy" style="width:100%;height:120px;object-fit:cover;display:block"/><div style="padding:10px 12px"><strong style="color:#fff;font-size:.95rem">Comercial e industrial</strong><p style="margin:4px 0 0;color:#cfe0f7;font-size:.82rem;line-height:1.35">Vitrinas, máquinas de hielo y chillers.</p></div></div></div>
               <h3 style="color:#fff;margin:4px 0 10px;font-size:1.1rem">Así de fácil lo pides</h3>
-              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px"><div style="flex:1 1 150px;background:rgba(64,200,255,.12);border-radius:12px;padding:10px 12px;text-align:left"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:#40C8FF;color:#0A1F44;font-weight:800;text-align:center;line-height:26px;margin-right:6px">1</span><span style="color:#fff;font-size:.9rem">Toca el botón y escríbenos por WhatsApp desde aquí.</span></div><div style="flex:1 1 150px;background:rgba(64,200,255,.12);border-radius:12px;padding:10px 12px;text-align:left"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:#40C8FF;color:#0A1F44;font-weight:800;text-align:center;line-height:26px;margin-right:6px">2</span><span style="color:#fff;font-size:.9rem">Cuéntanos qué equipo es y qué falla tiene.</span></div><div style="flex:1 1 150px;background:rgba(64,200,255,.12);border-radius:12px;padding:10px 12px;text-align:left"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:#40C8FF;color:#0A1F44;font-weight:800;text-align:center;line-height:26px;margin-right:6px">3</span><span style="color:#fff;font-size:.9rem">Agendamos la visita con tu 50% aplicado.</span></div></div>
-              <a class="btn x-cta-btn" href="https://wa.me/584127627440?text=Hola%20Inversiones%20Sergeman%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20mi%2050%25%20de%20descuento%20(PROMO-WEB)%20para%20" target="_blank" rel="noopener">Quiero mi 50% por WhatsApp</a>
-              <p style="margin:12px 0 0;font-size:.8rem;color:#b9cbe8">Valle de la Pascua y todo Guárico · Menciona el código PROMO-WEB · Válido solo para contactos hechos desde sergeman.netlify.app hasta el 30/11/2026.</p>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px"><div style="flex:1 1 150px;background:rgba(64,200,255,.12);border-radius:12px;padding:10px 12px;text-align:left"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:#40C8FF;color:#0A1F44;font-weight:800;text-align:center;line-height:26px;margin-right:6px">1</span><span style="color:#fff;font-size:.9rem">Toca el botón y escríbenos por WhatsApp desde aquí.</span></div><div style="flex:1 1 150px;background:rgba(64,200,255,.12);border-radius:12px;padding:10px 12px;text-align:left"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:#40C8FF;color:#0A1F44;font-weight:800;text-align:center;line-height:26px;margin-right:6px">2</span><span style="color:#fff;font-size:.9rem">Dinos dónde están tus 2 splits y cuándo te queda mejor.</span></div><div style="flex:1 1 150px;background:rgba(64,200,255,.12);border-radius:12px;padding:10px 12px;text-align:left"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:#40C8FF;color:#0A1F44;font-weight:800;text-align:center;line-height:26px;margin-right:6px">3</span><span style="color:#fff;font-size:.9rem">Hacemos el mantenimiento de los dos en la misma visita y pagas solo uno.</span></div></div>
+              <a class="btn x-cta-btn" href="https://wa.me/584127627440?text=Hola%20Inversiones%20Sergeman%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20la%20promo%202x1%20de%20enero%20(PROMO-2X1)%3A%20mantenimiento%20de%202%20splits%20por%20el%20precio%20de%201." target="_blank" rel="noopener">Quiero mi 2x1 por WhatsApp</a>
+              <p style="margin:12px 0 0;font-size:.8rem;color:#b9cbe8">Valle de la Pascua y todo Guárico · Menciona el código PROMO-2X1 · Válido del 01/01/2027 al 31/01/2027 para los 2 equipos en la misma dirección y la misma visita.</p>
+              <p style="margin:6px 0 0;font-size:.68rem;color:#8fa6c7">"Precios a consultar"</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="friolab" data-nav="FríoLab">
+          <div class="fl-feature">
+            <div>
+              <p class="fl-kicker">Tecnología HVACR de Sergeman</p>
+              <h2>Ingeniería de campo con <span>FríoLab.</span></h2>
+              <p>Herramientas de refrigeración, climatización, electricidad y gestión técnica para profesionales. Calcula, documenta y trabaja con mayor claridad en cada servicio.</p>
+              <div class="fl-buttons">
+                <a class='fl-primary' href='/friolab'>Explorar FríoLab y probar la demo</a>
+                <a class="fl-secondary" href="https://wa.me/584127627440?text=Hola%20Sergeman%2C%20quiero%20informaci%C3%B3n%20sobre%20Fr%C3%ADoLab%20PRO." target="_blank" rel="noopener noreferrer">Solicitar acceso profesional</a>
+              </div>
+            </div>
+            <div class="fl-panel">
+              <div class="fl-panel-head"><img loading="lazy" src="sergeman_logo_pro.png" alt="Logo Inversiones Sergeman"><span>FríoLab <br><small style="color:#64d8ff">4.0 Comercial</small></span></div>
+              <div class="fl-panel-grid">
+                <div><strong>P/T</strong><span>Presión y temperatura</span></div>
+                <div><strong>SH / SC</strong><span>Sobrecalentamiento y subenfriamiento</span></div>
+                <div><strong>ΔT</strong><span>Medición y conversión</span></div>
+                <div><strong>PRO</strong><span>Gestión y documentación técnica</span></div>
+              </div>
+              <p>Prueba herramientas básicas desde la web. La plataforma completa mantiene acceso controlado.</p>
             </div>
           </div>
         </section>
@@ -153,7 +198,7 @@
           </div>
           <div class="cards">
             <div>
-              <figure class="cards__media"><img src="trabajo_37.jpg" alt="Reparación de neveras — Inversiones Sergeman" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="trabajo_37.jpg" alt="Reparación de neveras — Inversiones Sergeman" /></figure>
               <h3>“Mi nevera no enfría”</h3>
               <p>Diagnóstico de compresor, relé, termostato, fugas y carga de gas.</p>
               <details class="x-more">
@@ -203,7 +248,7 @@
               <p><a class="link x-wa" href="https://wa.me/584127627440?text=Hola%20Inversiones%20Sergeman%2C%20tengo%20este%20problema%3A%20Se%20llena%20de%20hielo%20%2F%20no%20descongela" target="_blank" rel="noopener">Consultar por WhatsApp</a></p>
             </div>
             <div>
-              <figure class="cards__media"><img src="trabajo_02.jpg" alt="Servicio de aire acondicionado — Inversiones Sergeman" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="trabajo_02.jpg" alt="Servicio de aire acondicionado — Inversiones Sergeman" /></figure>
               <h3>“El aire acondicionado no enfría o gotea”</h3>
               <p>Limpieza, carga de refrigerante, drenaje y capacitores.</p>
               <details class="x-more">
@@ -228,7 +273,7 @@
               <p><a class="link x-wa" href="https://wa.me/584127627440?text=Hola%20Inversiones%20Sergeman%2C%20tengo%20este%20problema%3A%20El%20aire%20acondicionado%20no%20enfr%C3%ADa%20o%20gotea" target="_blank" rel="noopener">Consultar por WhatsApp</a></p>
             </div>
             <div>
-              <figure class="cards__media"><img src="trabajo_12.jpg" alt="Revisión de compresor y ventiladores — Inversiones Sergeman" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="trabajo_12.jpg" alt="Revisión de compresor y ventiladores — Inversiones Sergeman" /></figure>
               <h3>“Hace ruido o se apaga solo”</h3>
               <p>Compresor, ventiladores, protector térmico y voltaje.</p>
               <details class="x-more">
@@ -253,7 +298,7 @@
               <p><a class="link x-wa" href="https://wa.me/584127627440?text=Hola%20Inversiones%20Sergeman%2C%20tengo%20este%20problema%3A%20Hace%20ruido%20o%20se%20apaga%20solo" target="_blank" rel="noopener">Consultar por WhatsApp</a></p>
             </div>
             <div>
-              <figure class="cards__media"><img src="trabajo_21.jpg" alt="Reparación de tarjetas inverter — Inversiones Sergeman" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="trabajo_21.jpg" alt="Reparación de tarjetas inverter — Inversiones Sergeman" /></figure>
               <h3>“Se dañó la tarjeta de mi nevera inverter”</h3>
               <p>Reparación de la tarjeta o conversión a sistema convencional.</p>
               <details class="x-more">
@@ -277,7 +322,7 @@
               <p><a class="link x-wa" href="https://wa.me/584127627440?text=Hola%20Inversiones%20Sergeman%2C%20tengo%20este%20problema%3A%20Se%20da%C3%B1%C3%B3%20la%20tarjeta%20de%20mi%20nevera%20inverter" target="_blank" rel="noopener">Consultar por WhatsApp</a></p>
             </div>
             <div>
-              <figure class="cards__media"><img src="trabajo_03.jpg" alt="Refrigeración comercial — Inversiones Sergeman" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="trabajo_03.jpg" alt="Refrigeración comercial — Inversiones Sergeman" /></figure>
               <h3>“Mi negocio necesita frío”</h3>
               <p>Cuartos fríos, exhibidores, congeladores comerciales y chillers.</p>
               <details class="x-more">
@@ -311,32 +356,32 @@
           </div>
           <div class="cards">
             <div>
-              <figure class="cards__media"><img src="sergeman_04_hogar_fresco.jpg" alt="Hogar fresco y cómodo" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="sergeman_04_hogar_fresco.jpg" alt="Hogar fresco y cómodo" /></figure>
               <h3>Refrigeración doméstica</h3>
               <p>Neveras, congeladores, side-by-side, no-frost e inverter.</p>
             </div>
             <div>
-              <figure class="cards__media"><img src="sergeman_01_tecnico_split.jpg" alt="Técnico dando servicio a un aire split" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="sergeman_01_tecnico_split.jpg" alt="Técnico dando servicio a un aire split" /></figure>
               <h3>Aire acondicionado</h3>
               <p>Instalación, mantenimiento y reparación de splits y ventanas.</p>
             </div>
             <div>
-              <figure class="cards__media"><img src="sergeman_03_cuarto_frio.jpg" alt="Cuarto frío comercial" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="sergeman_03_cuarto_frio.jpg" alt="Cuarto frío comercial" /></figure>
               <h3>Refrigeración comercial</h3>
               <p>Cuartos fríos, exhibidoras y congeladores.</p>
             </div>
             <div>
-              <figure class="cards__media"><img src="sergeman_05_chiller.jpg" alt="Equipo chiller de HVAC" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="sergeman_05_chiller.jpg" alt="Equipo chiller de HVAC" /></figure>
               <h3>HVAC y chillers</h3>
               <p>Climatización y enfriamiento de equipos grandes.</p>
             </div>
             <div>
-              <figure class="cards__media"><img src="sergeman_06_mantenimiento.jpg" alt="Mantenimiento preventivo de un equipo" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="sergeman_06_mantenimiento.jpg" alt="Mantenimiento preventivo de un equipo" /></figure>
               <h3>Mantenimiento preventivo</h3>
               <p>Revisiones periódicas para que tu equipo no te deje sin frío.</p>
             </div>
             <div>
-              <figure class="cards__media"><img src="trabajo_33.jpg" alt="Cambio de compresores — Inversiones Sergeman" /></figure>
+              <figure class="cards__media"><img loading="lazy" src="trabajo_33.jpg" alt="Cambio de compresores — Inversiones Sergeman" /></figure>
               <h3>Compresores y refrigerante</h3>
               <p>Cambio de compresores y conversión de refrigerante: R600a, R134a y otros.</p>
             </div>
@@ -347,7 +392,7 @@
             </div>
           </div>
           <figure class="band is-portrait">
-            <img src="trabajo_06.jpg" alt="Mantenimiento preventivo — Inversiones Sergeman" />
+            <img loading="lazy" src="trabajo_06.jpg" alt="Mantenimiento preventivo — Inversiones Sergeman" />
             <figcaption>Mantenimiento preventivo: revisiones periódicas para que no te quedes sin frío</figcaption>
           </figure>
         </section>
@@ -410,10 +455,10 @@
             <p class="head__sub">Videos de referencia, 27 reels de técnicos que recomendamos (con crédito a sus autores) y guías en PDF para descargar. Los pusimos en su propia página para que esta cargue rápido.</p>
           </div>
           <div class="links">
-            <a class="btn x-cta-btn" href="aprende.html">Ver videos y guías</a>
-            <a class="btn" href="aprende.html#descargables">Descargar guías PDF</a>
-            <a class="btn" href="biblioteca.html">Biblioteca técnica (550+ manuales)</a>
-            <a class="btn" href="aprende.html#curso-netfrost">Curso gratis de refrigeración (7 niveles)</a>
+            <a class='btn x-cta-btn' href='/aprende'>Ver videos y guías</a>
+            <a class='btn' href='/aprende#descargables'>Descargar guías PDF</a>
+            <a class='btn' href='/biblioteca'>Biblioteca técnica (550+ manuales)</a>
+            <a class='btn' href='/aprende#curso-netfrost'>Curso gratis de refrigeración (7 niveles)</a>
           </div>
         </section>
 
@@ -424,18 +469,18 @@
           </div>
           <div class="pair">
             <figure class="band">
-              <img src="sergeman_02_manometros.jpg" alt="Manómetros de refrigeración en primer plano" />
+              <img loading="lazy" src="sergeman_02_manometros.jpg" alt="Manómetros de refrigeración en primer plano" />
               <figcaption>Medimos antes de cambiar cualquier pieza</figcaption>
             </figure>
             <div class="cards">
               <div>
-                <figure class="cards__media"><img src="trabajo_29.jpg" alt="Técnicos de Inversiones Sergeman" /></figure>
+                <figure class="cards__media"><img loading="lazy" src="trabajo_29.jpg" alt="Técnicos de Inversiones Sergeman" /></figure>
                 <h3>Lo que nos diferencia</h3>
                 <ul>
                   <li>Diagnóstico antes de cambiar piezas.</li>
                   <li>Te explicamos la falla en palabras claras.</li>
                   <li>Trabajo con vacío, carga por peso y repuestos adecuados.</li>
-                  <li>Atención en Valle de la Pascua y alrededores.</li>
+                  <li>Atención en Valle de la Pascua y todo Guárico.</li>
                   <li>Respuesta rápida por WhatsApp.</li>
                 </ul>
               </div>
@@ -467,7 +512,7 @@
             </article>
           </div>
           <figure class="band is-portrait">
-            <img src="trabajo_27.jpg" alt="Clientes satisfechos con Inversiones Sergeman" />
+            <img loading="lazy" src="trabajo_27.jpg" alt="Clientes satisfechos con Inversiones Sergeman" />
             <figcaption>Clientes satisfechos: reparamos y probamos el equipo frente a ti</figcaption>
           </figure>
           <aside class="callout" aria-label="Escríbenos ahora">
@@ -545,7 +590,7 @@
       </main>
       <footer class="foot">
         <div class="x-foot-brand">
-          <img src="sergeman_logo_pro.png" alt="Logo de Inversiones Sergeman" />
+          <img loading="lazy" src="sergeman_logo_pro.png" alt="Logo de Inversiones Sergeman" />
           <p><strong>Inversiones Sergeman</strong> · Valle de la Pascua, Guárico, Venezuela<br />
             WhatsApp <a class="link" href="https://wa.me/584127627440?text=Hola%20Inversiones%20Sergeman%2C%20vengo%20de%20su%20p%C3%A1gina%20y%20quiero%20un%20diagn%C3%B3stico%20para%20mi%20equipo." target="_blank" rel="noopener">0412-7627440</a> · Instagram <a class="link" href="https://www.instagram.com/inversionessergeman/" target="_blank" rel="noopener">@inversionessergeman</a></p>
         </div>
@@ -590,8 +635,7 @@
       })();
     </script>
 <script>
-(function(){var end=new Date('2026-12-01T04:00:00Z');if(new Date()>=end){var b=document.getElementById('promo-web');if(b)b.remove();return;}var c=document.getElementById('promo-countdown');if(c){var d=Math.ceil((end-new Date())/86400000);c.textContent=d<=1?'¡Último día!':'Quedan '+d+' días';}
-document.querySelectorAll('a[href^="https://wa.me/584127627440"]').forEach(function(a){if(a.href.indexOf('PROMO-WEB')<0){a.href+=encodeURIComponent(' (Vengo de la página web, PROMO-WEB 50%)');}});})();
+(function(){var start=new Date('2027-01-01T04:00:00Z'),end=new Date('2027-02-01T04:00:00Z'),now=new Date();var b=document.getElementById('promo-web');if(now>=end){if(b)b.remove();return;}var c=document.getElementById('promo-countdown');if(!c)return;if(now<start){c.textContent='¡Empieza el 1 de enero!';return;}var d=Math.ceil((end-now)/86400000);c.textContent=d<=1?'¡Último día!':'Quedan '+d+' días';})();
 </script>
   </body>
 </html>
